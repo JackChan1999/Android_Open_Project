@@ -8,6 +8,8 @@
 
 ## Android开源框架系列
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - 100% 離線優先食譜管理與每週飲食計畫應用程式，支援語音烹飪模式。
+
 - [Android开源项目](http://blog.csdn.net/axi295309066/article/details/53857958)
 
 - [Android开发常用开源框架2](http://blog.csdn.net/axi295309066/article/details/53763565)
